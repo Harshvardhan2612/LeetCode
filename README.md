@@ -43,6 +43,4 @@ Each problem is organized into its own directory named after the problem number 
 
 ---
 
-## 🔗 Connect
-* **GitHub:** [@Harshvardhan2612](https://github.com/Harshvardhan2612)
-* **LeetCode:** [Add your LeetCode profile link here]
+
