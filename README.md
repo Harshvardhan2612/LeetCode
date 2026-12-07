@@ -1,6 +1,6 @@
 # 💻 LeetCode DSA Solutions
 
-A structured archive of my Data Structures and Algorithms (DSA) solutions from [LeetCode](https://leetcode.com/), automatically synced via **LeetSync**.
+A structured archive of my Data Structures and Algorithms (DSA) solutions from [LeetCode](https://leetcode.com/)
 
 This repository tracks my daily problem-solving consistency, algorithmic thinking, and complexity analysis as I build strong core CS fundamentals.
 
