@@ -1,0 +1,20 @@
+class Solution {
+public:
+    bool isArmstrong(int n) {
+        long long sum=0;
+        int digits=0;
+        int num=n;
+        int numb=n;
+        while(n>0){
+            digits+=1;
+            n/=10;
+        }
+        while(num>0){
+            int last_digit=num%10;
+            sum=sum+pow(last_digit ,digits);
+            num/=10;
+
+        }
+        return(sum==numb);
+    }
+};
