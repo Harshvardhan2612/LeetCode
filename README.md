@@ -8,6 +8,7 @@ This repository tracks my daily problem-solving consistency, algorithmic thinkin
 
 ## 🛠️ Languages Used
 * **C++** (Primary for DSA & STL)
+* **Python** (Secondary)
 
 ---
 
